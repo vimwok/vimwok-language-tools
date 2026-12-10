@@ -1,4 +1,4 @@
-# Language tools
+# vimwok-language-tools
 
 Per-project Python environments and native Neovim LSP configuration.
 
@@ -6,7 +6,7 @@ Per-project Python environments and native Neovim LSP configuration.
 require("nvim_language_tools").setup()
 ```
 
-Requires Neovim 0.11.3+, nvim-editor-core and the selected server definitions from nvim-lspconfig. The setup API accepts optional capabilities, schemas and an installer callback. Use `require("nvim_language_tools.python").setup()` for Python environment commands.
+Requires Neovim 0.11.3+, vimwok-editor-core and the selected server definitions from nvim-lspconfig. The setup API accepts optional capabilities, schemas and an installer callback. Use `require("nvim_language_tools.python").setup()` for Python environment commands.
 
 <!-- package-keys -->
 ## Developer profile shortcuts
